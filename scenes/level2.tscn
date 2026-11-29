@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://bs1duilmnnqup" path="res://assets or idk/Terrain (16x16).png" id="2_rmy57"]
 [ext_resource type="PackedScene" uid="uid://bm1ebwkanjpsx" path="res://scenes/mainchar.tscn" id="3_qulpo"]
-[ext_resource type="Script" uid="uid://cggittallmt6x" path="res://scenes/mainchar.gd" id="4_jifot"]
 [ext_resource type="PackedScene" uid="uid://sbbwvl4o6x40" path="res://scenes/collectible.tscn" id="5_3opl0"]
 [ext_resource type="Script" uid="uid://dc1n41pljjwk5" path="res://scenes/progress_holder.gd" id="6_dc5vx"]
 [ext_resource type="PackedScene" uid="uid://davl03qymwvpw" path="res://scenes/main-menu.tscn" id="6_hrcei"]
@@ -218,7 +217,7 @@ sources/0 = SubResource("TileSetAtlasSource_7mycd")
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_34i2c"]
 distance = -101.71428
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_76toy"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34i2c"]
 content_margin_left = 35.0
 content_margin_top = 5.0
 content_margin_right = 35.0
@@ -229,10 +228,11 @@ corner_radius_top_right = 25
 corner_radius_bottom_right = 25
 corner_radius_bottom_left = 25
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8g4ke"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ku1j"]
 content_margin_left = 35.0
 content_margin_top = 5.0
 content_margin_right = 35.0
+content_margin_bottom = 5.0
 corner_radius_top_left = 25
 corner_radius_top_right = 25
 corner_radius_bottom_right = 25
@@ -252,7 +252,6 @@ layer_0/tile_data = PackedInt32Array(917504, 458752, 4, 917505, 458752, 4, 91750
 
 [node name="CharacterBody2D" parent="sceneobj" unique_id=54317563 instance=ExtResource("3_qulpo")]
 position = Vector2(122, 427)
-script = ExtResource("4_jifot")
 
 [node name="Camera2D" type="Camera2D" parent="sceneobj/CharacterBody2D" unique_id=841758150]
 
@@ -407,10 +406,10 @@ text = "points: 0"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="pause" type="Node" parent="menu" unique_id=150357894]
+[node name="pause" type="Node" parent="menu" unique_id=1505715853]
 script = ExtResource("10_bo4dx")
 
-[node name="pausepanel" type="Panel" parent="menu/pause" unique_id=1680994442]
+[node name="pausepanel" type="Panel" parent="menu/pause" unique_id=1486203829]
 unique_name_in_owner = true
 visible = false
 anchors_preset = 15
@@ -419,7 +418,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="menu/pause/pausepanel" unique_id=966339726]
+[node name="VBoxContainer" type="VBoxContainer" parent="menu/pause/pausepanel" unique_id=232995845]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -434,23 +433,23 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_constants/separation = 21
 
-[node name="continue" type="Button" parent="menu/pause/pausepanel/VBoxContainer" unique_id=1507743239]
+[node name="continue" type="Button" parent="menu/pause/pausepanel/VBoxContainer" unique_id=566469505]
 process_mode = 3
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
-theme_override_styles/normal = SubResource("StyleBoxFlat_76toy")
-theme_override_styles/hover = SubResource("StyleBoxFlat_8g4ke")
+theme_override_styles/normal = SubResource("StyleBoxFlat_34i2c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2ku1j")
 text = "continue"
 
-[node name="main menu" type="Button" parent="menu/pause/pausepanel/VBoxContainer" unique_id=1670122032]
+[node name="main menu" type="Button" parent="menu/pause/pausepanel/VBoxContainer" unique_id=349020325]
 process_mode = 3
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
-theme_override_styles/normal = SubResource("StyleBoxFlat_76toy")
-theme_override_styles/hover = SubResource("StyleBoxFlat_8g4ke")
+theme_override_styles/normal = SubResource("StyleBoxFlat_34i2c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2ku1j")
 text = "main menu"
 
-[node name="Label" type="Label" parent="menu/pause/pausepanel" unique_id=788770024]
+[node name="Label" type="Label" parent="menu/pause/pausepanel" unique_id=1797110898]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5

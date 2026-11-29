@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://bs1duilmnnqup" path="res://assets or idk/Terrain (16x16).png" id="2_bbk5w"]
 [ext_resource type="PackedScene" uid="uid://bm1ebwkanjpsx" path="res://scenes/mainchar.tscn" id="3_conm7"]
-[ext_resource type="Script" uid="uid://cggittallmt6x" path="res://scenes/mainchar.gd" id="4_d3jkd"]
 [ext_resource type="PackedScene" uid="uid://sbbwvl4o6x40" path="res://scenes/collectible.tscn" id="5_u3awl"]
 [ext_resource type="Script" uid="uid://dc1n41pljjwk5" path="res://scenes/progress_holder.gd" id="6_2ku1j"]
 [ext_resource type="Texture2D" uid="uid://t3wtxf67yh2r" path="res://assets or idk/MorningLayer6.png" id="6_14jow"]
@@ -241,7 +240,6 @@ layer_0/tile_data = PackedInt32Array(393216, 458752, 0, 458752, 458752, 1, 52428
 
 [node name="CharacterBody2D" parent="sceneobj" unique_id=54317563 instance=ExtResource("3_conm7")]
 position = Vector2(209, 620)
-script = ExtResource("4_d3jkd")
 
 [node name="Camera2D" type="Camera2D" parent="sceneobj/CharacterBody2D" unique_id=2104670266]
 position_smoothing_enabled = true
@@ -410,10 +408,10 @@ layout_mode = 2
 texture = ExtResource("9_conm7")
 expand_mode = 2
 
-[node name="pause" type="Node" parent="menu" unique_id=518251536]
+[node name="pause" type="Node" parent="menu" unique_id=2100864460]
 script = ExtResource("11_2ku1j")
 
-[node name="pausepanel" type="Panel" parent="menu/pause" unique_id=1661944755]
+[node name="pausepanel" type="Panel" parent="menu/pause" unique_id=486132329]
 unique_name_in_owner = true
 visible = false
 anchors_preset = 15
@@ -422,7 +420,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="menu/pause/pausepanel" unique_id=1727430243]
+[node name="VBoxContainer" type="VBoxContainer" parent="menu/pause/pausepanel" unique_id=1075638364]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -437,7 +435,7 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_constants/separation = 21
 
-[node name="continue" type="Button" parent="menu/pause/pausepanel/VBoxContainer" unique_id=616831393]
+[node name="continue" type="Button" parent="menu/pause/pausepanel/VBoxContainer" unique_id=231025086]
 process_mode = 3
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
@@ -445,7 +443,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_34i2c")
 theme_override_styles/hover = SubResource("StyleBoxFlat_2ku1j")
 text = "continue"
 
-[node name="main menu" type="Button" parent="menu/pause/pausepanel/VBoxContainer" unique_id=794101600]
+[node name="main menu" type="Button" parent="menu/pause/pausepanel/VBoxContainer" unique_id=665719554]
 process_mode = 3
 layout_mode = 2
 theme_override_font_sizes/font_size = 60
@@ -453,7 +451,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_34i2c")
 theme_override_styles/hover = SubResource("StyleBoxFlat_2ku1j")
 text = "main menu"
 
-[node name="Label" type="Label" parent="menu/pause/pausepanel" unique_id=2121343198]
+[node name="Label" type="Label" parent="menu/pause/pausepanel" unique_id=872826536]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
