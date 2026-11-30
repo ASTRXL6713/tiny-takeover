@@ -12,7 +12,7 @@ Built With
   
  Features
 
-  2D platformin
+  2D platforming
 
   Character movement and jumping
 
